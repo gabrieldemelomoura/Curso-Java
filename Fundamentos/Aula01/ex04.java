@@ -3,13 +3,12 @@ import java.util.Scanner;
 import java.util.Locale;
 
 public class ex04 {
-    public static final int TF = 10;
+    public static final int TF = 10; // final é usado para não permitir que o valor da variável seja alteradoo
 
     public static void main(String[] args){
         Scanner input = new Scanner(System.in).useLocale(Locale.US);
         int[] vetCod = new int[TF];
         String[] vNome = new String[TF];
-        boolean cadastrado = false;
         int codTest, pos, tl = 0;
         int opcao;
 
@@ -38,7 +37,6 @@ public class ex04 {
 
                         if(pos < tl){
                             System.out.println("Pessoa já cadastrada!");
-                            cadastrado = false;
                         }
                         else{
                             vetCod[tl] = codTest;
@@ -47,7 +45,6 @@ public class ex04 {
                             vNome[tl] = input.nextLine();
 
                             System.out.println("Cadastrado com sucesso!");
-                            cadastrado = true;
 
                             tl++;
                         }
@@ -91,6 +88,9 @@ public class ex04 {
                     }
                     break;
                 }
+                case 0:{
+                    System.out.println("Finalizando...");
+                }
                 default:{
                     System.out.println("[ERROR]: Opção inválida!");
                     break;
@@ -102,7 +102,7 @@ public class ex04 {
     }
 
     public static int busca(int[] vetCod, int tl, int cod){
-        int pos = 0;
+        int pos;
         
         pos = 0;
         while(pos < tl && vetCod[pos] != cod){
