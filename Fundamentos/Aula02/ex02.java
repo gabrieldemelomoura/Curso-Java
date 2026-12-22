@@ -6,7 +6,8 @@ public class ex02 {
     public static void main(String[] args){
         Scanner input = new Scanner(System.in).useLocale(Locale.US);
         int op;
-        int adicao, subtracao, multiplicacao, divisao;
+        int adicao, subtracao, multiplicacao;
+        double divisao;
         int num1, num2;
 
         do{
@@ -96,10 +97,10 @@ public class ex02 {
         multiplicacao = a * b;
         return multiplicacao;
     }
-    public static int divisao(int a, int b){
-        int divisao;
+    public static double divisao(int a, int b){
+        double divisao;
 
-        if(a == 0 || b == 0){
+        if(b == 0){
             System.out.println("Operação inválida!");
             return 0;
         }

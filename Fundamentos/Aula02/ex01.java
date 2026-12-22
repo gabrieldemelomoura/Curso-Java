@@ -14,25 +14,25 @@ public class ex01 {
         System.out.println("Digite sua idade:");
         idade = input.nextInt();
 
-        clacificacao(idade);
+        clacificacao(idade, nome);
 
         input.close();
     }
-    public static void clacificacao(int idade){
+    public static void clacificacao(int idade, String nome){
         if(idade > 0 && idade < 12){
-            System.out.println("Criança!");
+            System.out.printf("%s é Criança!\n", nome);
         }
         else if(idade >= 12 && idade <= 17){
-            System.out.println("Adolecente!");
+            System.out.printf("%s é Adolecente!\n", nome);
         }
         else if(idade >= 18 && idade <= 59){
-            System.out.println("Adulto!");
+            System.out.printf("%s é Adulto!\n", nome);
         }
         else if(idade >= 60){
-            System.out.println("Idoso!");
+            System.out.printf("%s é Idoso!\n", nome);
         }
         else{
-            System.out.println("Opção inválida!");
+            System.out.printf("Opção inválida!");
         }
     }
 }
