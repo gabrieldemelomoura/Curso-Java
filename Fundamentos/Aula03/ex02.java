@@ -1,4 +1,4 @@
-package Fundamentos.Aula03;
+package Fundamentos.Aula03; // Pacote que indica onde a class está localizada
 import java.util.Scanner;
 
 public class ex02 {
